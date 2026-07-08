@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ImpactFund</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: lightskyblue; font-family: Verdana, Geneva, Tahoma, sans-serif;">
+
+<header>
+    <h1>ImpactFund</h1>
+    <p>Empowering People. Supporting Real Causes.</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Projects</a>
+    <a href="#">About</a>
+</nav>
+
+<section class="intro">
+    <h2>Welcome</h2>
+    <p>ImpactFund is a simple crowdfunding platform where individuals and communities can raise funds for meaningful causes like education, healthcare, and sustainability.</p>
+</section>
+
+<section class="projects">
+    <h2>Ongoing Campaigns</h2>
+
+    <!-- Project 1 -->
+    <div class="card">
+        <h3>🎓 Education for Rural Students</h3>
+        <p>Goal: ₹10,000</p>
+        <p id="amt1">Raised: ₹4000</p>
+
+        <div class="bar">
+            <div id="bar1"></div>
+        </div>
+
+        <input type="number" id="don1" placeholder="Enter amount">
+        <button onclick="donate(1)">Contribute</button>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="card">
+        <h3>🏥 Medical Support Fund</h3>
+        <p>Goal: ₹8000</p>
+        <p id="amt2">Raised: ₹2500</p>
+
+        <div class="bar">
+            <div id="bar2"></div>
+        </div>
+
+        <input type="number" id="don2" placeholder="Enter amount">
+        <button onclick="donate(2)">Contribute</button>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="card">
+        <h3>🌳 Urban Tree Plantation</h3>
+        <p>Goal: ₹6000</p>
+        <p id="amt3">Raised: ₹1500</p>
+
+        <div class="bar">
+            <div id="bar3"></div>
+        </div>
+
+        <input type="number" id="don3" placeholder="Enter amount">
+        <button onclick="donate(3)">Contribute</button>
+    </div>
+
+</section>
+
+<section class="about">
+    <h2>About This Project</h2>
+    <p>This is a student-developed web application demonstrating basic front-end development using HTML, CSS, and JavaScript. It focuses on usability, clarity, and real-world relevance.</p>
+</section>
+
+<footer>
+    <p>© 2026 ImpactFund | Student Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
